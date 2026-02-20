@@ -1,0 +1,76 @@
+# Tests
+
+## Test 1 - App loads and displays hero slide
+Viewport: desktop
+Description: Verifies the Maakouda dashboard loads with hero branding and KPIs.
+
+Steps:
+1. Navigate to the app
+2. Wait for page to fully load
+
+Expected: "Maakouda" heading is visible. Four KPI counters (Total Revenue, Accounts, Regions, Growth) are displayed. A "View Full Report" or navigation button is present.
+
+## Test 2 - Navigation between slides works [sanity]
+Viewport: desktop
+Description: Verifies slide navigation via dots and arrows.
+
+Steps:
+1. Navigate to the app
+2. Click the next arrow button
+3. Verify Slide 2 (Executive Summary) loads with a revenue chart
+4. Click the third dot indicator in the navigation
+5. Verify Slide 3 (Segment Analysis) loads with segment cards
+
+Expected: Slides change smoothly. Each slide shows distinct content. Navigation dots reflect the active slide.
+
+## Test 3 - Executive summary displays revenue chart
+Viewport: desktop
+Description: Verifies the executive summary slide renders KPI cards and area chart.
+
+Steps:
+1. Navigate to the app
+2. Navigate to slide 2 (Executive Summary)
+3. Wait for chart to render
+
+Expected: Four KPI cards are visible with non-zero values. An area chart showing revenue by quarter is displayed with data points.
+
+## Test 4 - Segment analysis shows charts
+Viewport: desktop
+Description: Verifies segment analysis slide displays stacked bar and donut chart.
+
+Steps:
+1. Navigate to the app
+2. Navigate to slide 3 (Segment Analysis)
+
+Expected: Three segment cards (Enterprise, Mid-Market, Micro) are visible. A stacked bar chart and a donut chart are displayed.
+
+## Test 5 - Mobile hero slide renders correctly
+Viewport: mobile
+Description: Verifies responsive layout on mobile.
+
+Steps:
+1. Navigate to the app
+2. Wait for page to fully load
+
+Expected: Maakouda heading is visible. KPI cards stack vertically. Navigation arrows are accessible at the bottom of the screen.
+
+## Test 6 - Top performers table loads
+Viewport: desktop
+Description: Verifies the seller rankings slide.
+
+Steps:
+1. Navigate to the app
+2. Navigate to slide 5 (Top Performers)
+
+Expected: A bar chart ranking sellers by revenue is visible. A table with seller names, revenue amounts, and deal counts is displayed.
+
+## Test 7 - All seven slides are accessible
+Viewport: desktop
+Description: Verifies all slides can be reached and display content.
+
+Steps:
+1. Navigate to the app
+2. Click through all 7 navigation dots sequentially
+3. Verify each slide has a title and content
+
+Expected: All 7 slides load without errors. Each slide displays charts, tables, or KPI cards with data.
