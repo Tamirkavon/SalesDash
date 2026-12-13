@@ -5,3 +5,28 @@ dist
 *.log
 .DS_Store
 .cursor
+
+# --- added for cloud setup ---
+# Secrets
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*secret*
+*credentials*.json
+.stats-key
+# Dependencies
+venv/
+.venv/
+__pycache__/
+# Build output
+build/
+.next/
+# Local tool state
+.claude/settings.local.json
+.claude/worktrees/
+.claude/scheduled_tasks.lock
+.playwright-mcp/
+.netlify/
